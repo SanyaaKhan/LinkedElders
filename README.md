@@ -121,7 +121,7 @@ N8N.md            how the workflows are built
 
 ## Team
 
-I was part of a team of five at the Long Life Hack: me (Sanya Khan, [SanyaaKhan](https://github.com/SanyaaKhan)), Francesco Clementoni ([ArturoDente](https://github.com/ArturoDente)), Flavio ([FlavioB9](https://github.com/FlavioB9)), Fabio and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)).
+I was part of a team of five at the Long Life Hack: me (Sanya Khan, [SanyaaKhan](https://github.com/SanyaaKhan)), Francesco Clementoni ([ArturoDente](https://github.com/ArturoDente)), Flavio ([FlavioB9](https://github.com/FlavioB9)) and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)).
 
 ## Source and license
 
