@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://arturodente.github.io/casa_riposo_diffusa/">Live demo</a> ·
   <a href="slides/LinkedElders.pdf">Slides (PDF)</a> ·
   <a href="slides/LinkedElders.pptx">Slides (PowerPoint)</a> ·
   <a href="README.it.md">Italiano</a>
@@ -22,6 +21,8 @@
 
 
 Built in one day at **Codemotion Beautiful Hack 2026** in Rome (Long Life Hack, Challenge 1).
+
+I was one of the five people on the team. I worked on the interface design together with Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)). This is my copy of the team project.
 
 ## The problem
 
@@ -77,9 +78,9 @@ No health data is collected, only the neighbourhood network.
 
 ```mermaid
 flowchart LR
-    A["React app<br>older person + coordinator"] -- "JSON over webhooks" --> B["n8n<br>automation"]
-    B --> C[("Supabase<br>PostgreSQL")]
-    A -- "REST API" --> D["WordPress<br>almanac and news"]
+  A["React app<br>older person + coordinator"] -- "JSON over webhooks" --> B["n8n<br>automation"]
+  B --> C[("Supabase<br>PostgreSQL")]
+  A -- "REST API" --> D["WordPress<br>almanac and news"]
 ```
 
 | Layer | Technology | Responsibility |
@@ -96,7 +97,7 @@ The app never talks to the database directly: every read and write goes through 
 Requirements: Node.js 20.19 or later (Vite 8 needs it).
 
 ```bash
-git clone https://github.com/Owes-UX/LinkedElders.git
+git clone https://github.com/SanyaaKhan/LinkedElders.git
 cd LinkedElders
 npm install
 npm run dev
@@ -120,8 +121,8 @@ N8N.md            how the workflows are built
 
 ## Team
 
-Built by a team of five at the Long Life Hack: Sanya Khan ([SanyaaKhan](https://github.com/SanyaaKhan)), Francesco Clementoni ([ArturoDente](https://github.com/ArturoDente)), Flavio ([FlavioB9](https://github.com/FlavioB9)), Fabio and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)).
+I was part of a team of five at the Long Life Hack: me (Sanya Khan, [SanyaaKhan](https://github.com/SanyaaKhan)), Francesco Clementoni ([ArturoDente](https://github.com/ArturoDente)), Flavio ([FlavioB9](https://github.com/FlavioB9)), Fabio and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)).
 
 ## Source and license
 
-This repository is a copy of the team repository [ArturoDente/casa_riposo_diffusa](https://github.com/ArturoDente/casa_riposo_diffusa), without the hidden demo login used during the pitch. It is shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+This repository is my copy of the team repository [ArturoDente/casa_riposo_diffusa](https://github.com/ArturoDente/casa_riposo_diffusa), without the hidden demo login used during the pitch. It is shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
