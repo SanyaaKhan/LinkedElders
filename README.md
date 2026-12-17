@@ -123,6 +123,6 @@ N8N.md            how the workflows are built
 
 A team of four at the Long Life Hack: Sanya Khan, Francesco Clementoni, Flavio and Owes Mehboob.
 
-## Source and license
+## License
 
-This repository is a copy of the team repository [ArturoDente/casa_riposo_diffusa](https://github.com/ArturoDente/casa_riposo_diffusa), without the hidden demo login used during the pitch. It is shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+Shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
