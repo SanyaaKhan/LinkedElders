@@ -22,7 +22,7 @@
 
 Built in one day at **Codemotion Beautiful Hack 2026** in Rome (Long Life Hack, Challenge 1).
 
-I was one of the five people on the team. I worked on the interface design together with Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)). This is my copy of the team project.
+I was one of the four people on the team. I worked on the interface design together with Owes Mehboob.
 
 ## The problem
 
@@ -121,8 +121,8 @@ N8N.md            how the workflows are built
 
 ## Team
 
-I was part of a team of five at the Long Life Hack: me (Sanya Khan, [SanyaaKhan](https://github.com/SanyaaKhan)), Francesco Clementoni ([ArturoDente](https://github.com/ArturoDente)), Flavio ([FlavioB9](https://github.com/FlavioB9)) and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)).
+A team of four at the Long Life Hack: Sanya Khan, Francesco Clementoni, Flavio and Owes Mehboob.
 
 ## Source and license
 
-This repository is my copy of the team repository [ArturoDente/casa_riposo_diffusa](https://github.com/ArturoDente/casa_riposo_diffusa), without the hidden demo login used during the pitch. It is shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+This repository is a copy of the team repository [ArturoDente/casa_riposo_diffusa](https://github.com/ArturoDente/casa_riposo_diffusa), without the hidden demo login used during the pitch. It is shared under the [PolyForm Noncommercial License 1.0.0](LICENSE).
